@@ -2,7 +2,7 @@
 format: html
 toc: false
 article-number: "26034"
-date-modified: "June 30, 2026"
+date-modified: "November 03, 2026"
 #date-modified: today
 
 ---
@@ -71,7 +71,7 @@ Phone: +46 (0) 10 205 20 00
 E-mail: [info@folkhalsomyndigheten.se](mailto:info@folkhalsomyndigheten.se)
  
 
-[www.folkhalsomyndigheten.se](www.folkhalsomyndigheten.se){target="_blank"}
+[https://folkhalsomyndigheten.se](https://folkhalsomyndigheten.se){target="_blank"}
 
  
 
@@ -84,7 +84,7 @@ Phone: +46 (0) 18 67 40 00
 E-mail: [svarm@sva.se](mailto:svarm@sva.se)
 
 
-[www.sva.se](www.sva.se){target="_blank"} 
+[https://sva.se](sva.se){target="_blank"} 
 
 ### License
 
@@ -92,7 +92,7 @@ Text, tables, and figures may be cited and reprinted only with reference to this
 
 ### Citation
 
-Public Health Agency of Sweden & The Swedish Veterinary Agency of Sweden. (2025). *Swedres-Svarm 2025: Consumption of antibiotics and occurrence of antibiotic resistance in Sweden.* Folkhälsomyndigheten. [https://folkhalsomyndigheten-rapporter.github.io/swedres-svarm-2025](https://folkhalsomyndigheten-rapporter.github.io/swedres-svarm-2025)
+Public Health Agency of Sweden & The Swedish Veterinary Agency of Sweden. (2026). *Swedres-Svarm 2025: Consumption of antibiotics and occurrence of antibiotic resistance in Sweden.* Folkhälsomyndigheten. [https://folkhalsomyndigheten-rapporter.github.io/swedres-svarm-2025](https://folkhalsomyndigheten-rapporter.github.io/swedres-svarm-2025)
 
 BibTeX:
 
@@ -100,7 +100,7 @@ BibTeX:
 @report{SwedresSvarm2025,
     title = {Swedres-Svarm 2025: Consumption of Antibiotics and Occurrence of Antibiotic Resistance in Sweden},
     author = {Public Health Agency of Sweden & Swedish Veterinary Agency},
-    year = {2025},
+    year = {2026},
     institution = {Folkhälsomyndigheten},
     address  = {Stockholm, Sweden},
     url = {https://folkhalsomyndigheten-rapporter.github.io/swedres-svarm-2025}
@@ -108,7 +108,7 @@ BibTeX:
 ```
 
 ### Archive
-Previous Swedres and Svarm reports are available for download at: [www.sva.se/swedres-svarm](www.sva.se/swedres-svarm/){target="_blank"}.
+Previous Swedres and Svarm reports are available for download at: [https://sva.se/swedres-svarm](https://sva.se/swedres-svarm/){target="_blank"}.
 
 ### Cover acknowledgment
 Cover designed by Ingvar Westerdahl and Thomas Isaksson.
