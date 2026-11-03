@@ -128,7 +128,7 @@ p <- df |>
              data_id = data_id)) +
   geom_col_interactive(aes(tooltip = tooltip_b),width = 0.5, position = position_dodge(0.7)) +
   labs(y=NULL,
-       x = "DDD/1 000 inhabitants per year") +
+       x = "Prescriptions/1 000 inhabitants per year") +
   scale_x_continuous(expand = c(0,0),limits=c(0,round(max(df$value)*1.1,-2))) +
   scale_fill_SweSva() + 
   theme_SweSva() +
