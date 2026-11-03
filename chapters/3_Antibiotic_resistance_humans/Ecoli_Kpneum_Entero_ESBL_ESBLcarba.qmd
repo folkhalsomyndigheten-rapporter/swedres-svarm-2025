@@ -816,7 +816,8 @@ df <-
 #| warning: false
 
 p <- df |> 
-  filter(age_cat != "Total") |> 
+  filter(age_cat != "Total") |>
+  mutate(age_cat = factor(age_cat, levels = c("<1","1-4","5-19","20-44","45-64","65-84","85+"))) |> 
   mutate(data_id = row_number(),
          tooltip_b = glue::glue('<b>Antibiotic:</b> {antibiotic}
                                     <b>Gender:</b> {sex}
