@@ -26,7 +26,7 @@ Resistance levels are stable for most antibiotics in both blood isolates and non
 
 ### Microbiological surveillance programme, *Pseudomonas* spp. 
 
-In total, 56 unique (per patient, year, species and sequence type) *Pseudomonas* spp. isolates were analysed in 2025, of which 15 belonged to the microbiological surveillance programme for ESBL~CARBA~-producing *Pseudomonas* spp. Eight of these isolates carried a *bla*~NDM~-gene, three *bla*~NDM~, two *bla*~VIM~ and two *bla*~IMP~. Three clusters were active during 2025, with four patients in the two largest clusters (*bla*~NDM~, *bla*~GES~) and two patients in the remaining cluster (*bla*~NDM~).
+In total, 56 unique (per patient, year, species and sequence type) *Pseudomonas* spp. isolates were analysed in 2025, of which 15 belonged to the microbiological surveillance programme for ESBL~CARBA~-producing *Pseudomonas* spp. Eight of these isolates carried a *bla*~NDM~-gene, three *bla*~GES~, two *bla*~VIM~ and two *bla*~IMP~. Three clusters were active during 2025, with four patients in the two largest clusters (*bla*~NDM~, *bla*~GES~) and two patients in the remaining cluster (*bla*~NDM~).
 
 
 ::: panel-tabset
