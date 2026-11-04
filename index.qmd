@@ -84,7 +84,7 @@ Phone: +46 (0) 18 67 40 00
 E-mail: [svarm@sva.se](mailto:svarm@sva.se)
 
 
-[https://sva.se](sva.se){target="_blank"} 
+[https://sva.se](https://sva.se){target="_blank"} 
 
 ### License
 
